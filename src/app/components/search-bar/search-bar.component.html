@@ -1,0 +1,27 @@
+
+<div class="search-container">
+  <div class="search-wrapper">
+    <input 
+      type="text" 
+      class="search-input" 
+      placeholder="Search by email..."
+      [(ngModel)]="searchTerm"
+      (input)="onInputChange()"
+      (keyup.enter)="onSearch()"
+      autocomplete="off"
+    >
+    <button 
+      class="btn btn-primary" 
+      (click)="onSearch()"
+    >
+      <span>Search</span>
+    </button>
+    <button 
+      *ngIf="showReset"
+      class="btn btn-secondary" 
+      (click)="onReset()"
+    >
+      <span>Reset</span>
+    </button>
+  </div>
+</div>
